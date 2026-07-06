@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="black"/>
+  <defs>
+    <g id="mark" fill="none" stroke="white" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M44 0 0 46l44 46"/>
+      <path d="M98 0 64 92"/>
+      <path d="M118 0l44 46-44 46"/>
+    </g>
+  </defs>
+  <g opacity="1">
+    <use href="#mark" x="28" y="44" transform="rotate(14 109 90)"/>
+    <use href="#mark" x="302" y="168" transform="rotate(14 383 214)"/>
+    <use href="#mark" x="578" y="292" transform="rotate(14 659 338)"/>
+    <use href="#mark" x="116" y="430" transform="rotate(14 197 476)"/>
+    <use href="#mark" x="392" y="554" transform="rotate(14 473 600)"/>
+    <use href="#mark" x="668" y="678" transform="rotate(14 749 724)"/>
+  </g>
+</svg>
